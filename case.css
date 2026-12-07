@@ -42,7 +42,7 @@ h1,h2,h3 { letter-spacing:-.055em; line-height:1.25; text-wrap:balance; }
 .layout { display:grid; grid-template-columns:165px minmax(0,1fr); gap:clamp(1.5rem,6vw,5rem); padding:3.7rem 0 4.5rem; }
 .toc { align-self:start; position:sticky; top:1.5rem; display:grid; gap:.55rem; font-size:.91rem; border-left:2px solid var(--line); padding-left:1rem; }
 .toc a { text-decoration:none; color:var(--muted); } .toc a:hover { text-decoration:underline; color:var(--accent); }
-.content { min-width:0; } .content section + section { margin-top:2.6rem; border-top:1px solid var(--line); padding-top:2.3rem; }
+.content { min-width:0; } .content section + section { margin-top:1.75rem; border-top:1px solid var(--line); padding-top:1.75rem; }
 .content section > h2 { font-size:clamp(1.5rem,3vw,2.05rem); margin-bottom:1rem; }
 .content p { max-width:75ch; } .content p+p { margin-top:.65rem; }
 .cases { display:grid; gap:.9rem; } .scenario,.metric { padding:1.2rem 1.45rem; background:var(--surface); border:1px solid var(--line); border-radius:.7rem; }
@@ -54,6 +54,7 @@ h1,h2,h3 { letter-spacing:-.055em; line-height:1.25; text-wrap:balance; }
 .hint { font-size:.88rem; color:var(--muted); margin-top:.8rem; }
 table { width:100%; border-collapse:collapse; margin-top:1rem; font-size:.96rem; } th,td { text-align:left; padding:.78rem .72rem; border-bottom:1px solid var(--line); vertical-align:top; }
 thead th { background:var(--tint); } tbody th { width:27%; }
+@media (min-width:751px) { .content tbody th { width:7rem; } }
 details { margin-top:1rem; background:var(--surface); border:1px solid var(--line); border-radius:.65rem; padding:.85rem 1.15rem; }
 summary { cursor:pointer; font-weight:700; color:var(--accent); } details ul { margin:.8rem 0 .2rem; padding-left:1.3rem; } li+li { margin-top:.4rem; }
 .resources { display:flex; flex-wrap:wrap; gap:.65rem; } .resources a { display:inline-block; font-size:.92rem; font-weight:650; padding:.5rem .9rem; border:1px solid var(--line); border-radius:.4rem; background:var(--surface); text-decoration:none; } .resources a:hover { border-color:var(--accent); text-decoration:underline; }
