@@ -45,6 +45,8 @@ h1,h2,h3 { letter-spacing:-.055em; line-height:1.25; text-wrap:balance; }
 .content { min-width:0; } .content section + section { margin-top:1.75rem; border-top:1px solid var(--line); padding-top:1.75rem; }
 .content section > h2 { font-size:clamp(1.5rem,3vw,2.05rem); margin-bottom:1rem; }
 .content p { max-width:75ch; } .content p+p { margin-top:.65rem; }
+#validation > h3 + p { margin-top:.5rem; }
+#validation > .metric + p, #validation > p + p { margin-top:1rem; }
 .cases { display:grid; gap:.9rem; } .scenario,.metric { padding:1.2rem 1.45rem; background:var(--surface); border:1px solid var(--line); border-radius:.7rem; }
 .scenario h3 { font-size:1.13rem; color:var(--accent); margin-bottom:.7rem; }
 .scenario dl { display:grid; grid-template-columns:5.6rem minmax(0,1fr); gap:.4rem .75rem; } dt { font-weight:730; } dd { margin:0; }
